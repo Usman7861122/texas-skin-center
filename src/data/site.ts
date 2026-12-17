@@ -233,7 +233,6 @@ export const media = {
 };
 
 export const gallery = [
-  { image: '/images/gallery/g4.jpg', title: 'A warm welcome', description: 'Friendly faces greet you at every visit.', badge: 'Our team', pos: '50% 22%' },
   { image: '/images/gallery/g5.jpg', title: 'Careful skin checks', description: 'Unhurried exams with time for your questions.', badge: 'Patient care', pos: '50% 35%' },
   { image: '/images/gallery/g1.jpg', title: 'Planning your care', description: 'Every plan starts with a team conversation.', badge: 'Behind the scenes', pos: '25% 30%' },
   { image: '/images/gallery/g6.jpg', title: 'Clear explanations', description: 'We walk you through each step, in plain words.', badge: 'Exam room', pos: '40% 35%' },
