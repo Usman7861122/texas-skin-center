@@ -181,19 +181,19 @@ export const posts = [
     title: 'Where to Get Juvederm Lip Fillers in Pearland 77584: Expert Lip Augmentation',
     date: 'August 17, 2026',
     href: `${OLD}/where-to-get-juvederm-lip-fillers-in-pearland-77584-expert-lip-augmentation/`,
-    img: `${OLD}/wp-content/uploads/2026/08/pexels-farhadirani-34775440-scaled.jpg`,
+    img: '/images/blog/lip-fillers.jpg',
   },
   {
     title: 'How Long Does It Take to Get a Dermatologist Appointment in Texas?',
     date: 'May 29, 2026',
     href: `${OLD}/how-long-does-it-take-to-get-a-dermatologist-appointment-in-texas/`,
-    img: '/images/DSC05723-1-scaled-e1761843955868.jpg',
+    img: '/images/blog/appointment-wait.jpg',
   },
   {
     title: 'Who Is the Best Dermatologist Near Me Who Takes My Insurance?',
     date: 'May 29, 2026',
     href: `${OLD}/who-is-the-best-dermatologist-near-me-who-takes-my-insurance/`,
-    img: '/images/DSC00616-scaled-1-e1768836927658.jpg',
+    img: '/images/blog/insurance.jpg',
   },
 ];
 
